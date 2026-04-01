@@ -3,7 +3,7 @@
 <plist version="1.0">
 <dict>
 	<key>bundleid</key>
-	<string>com.alfredapp.vitor.openai</string>
+	<string>com.jerieljan.alfred-openai</string>
 	<key>connections</key>
 	<dict>
 		<key>002874FF-3AE4-4E8F-A4F8-65844E5D6CFB</key>
@@ -718,13 +718,13 @@
 		</array>
 	</dict>
 	<key>createdby</key>
-	<string>Vítor Galvão</string>
+	<string>Jeriel Jan del Prado (orig. Vítor Galvão)</string>
 	<key>description</key>
-	<string>OpenAI integrations</string>
+	<string>OpenAI API integration (modded)</string>
 	<key>disabled</key>
 	<false/>
 	<key>name</key>
-	<string>ChatGPT / DALL-E</string>
+	<string>AI Assistant Workflow</string>
 	<key>objects</key>
 	<array>
 		<dict>
@@ -2768,6 +2768,6 @@ Query DALL·E via the `dalle` keyword.
 	<key>version</key>
 	<string>26.1</string>
 	<key>webaddress</key>
-	<string>https://github.com/alfredapp/openai-workflow/</string>
+	<string>https://github.com/jerieljan/openai-workflow/</string>
 </dict>
 </plist>

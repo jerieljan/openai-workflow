@@ -1,8 +1,8 @@
-# <img src='Workflow/icon.png' width='45' align='center' alt='icon'> ChatGPT / DALL-E Alfred Workflow
+# <img src='Workflow/icon.png' width='45' align='center' alt='icon'> AI Assistant Workflow
 
-OpenAI integrations
+*Forked from the original ChatGPT / DALL-E workflow by the Alfred team, modified to support others*
 
-[⤓ Install on the Alfred Gallery](https://alfred.app/workflows/alfredapp/openai)
+OpenAI API integration
 
 ## Setup
 
@@ -10,6 +10,15 @@ OpenAI integrations
 2. On the [API keys page](https://platform.openai.com/api-keys), click `+ Create new secret key`.
 3. Name your new secret key and click `Create secret key`.
 4. Copy your secret key and add it to the [Workflow’s Configuration](https://www.alfredapp.com/help/workflows/user-configuration/).
+
+## Workflow Setup
+
+This workflow, unlike the original, is not in the Alfred Gallery, but is fairly easy to install:
+
+- Clone this repository
+- `make install` if you have Make, or just zip up the Workflow directory's contents 
+  then rename it to `openai.alfredworkflow` (replacing the `.zip`
+- Open the workflow file and let Alfred import it.
 
 ## Usage
 
