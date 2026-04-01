@@ -2467,6 +2467,10 @@ Query DALL·E via the `dalle` keyword.
 						<string>o4 mini</string>
 						<string>o4-mini</string>
 					</array>
+					<array>
+						<string>Custom</string>
+						<string>custom</string>
+					</array>
 				</array>
 			</dict>
 			<key>description</key>
@@ -2477,6 +2481,48 @@ Query DALL·E via the `dalle` keyword.
 			<string>popupbutton</string>
 			<key>variable</key>
 			<string>gpt_model</string>
+		</dict>
+		<dict>
+			<key>config</key>
+			<dict>
+				<key>default</key>
+				<string></string>
+				<key>placeholder</key>
+				<string>llama3-8b-8192</string>
+				<key>required</key>
+				<false/>
+				<key>trim</key>
+				<true/>
+			</dict>
+			<key>description</key>
+			<string>Required when Model is set to Custom. Enter the model ID from your provider (e.g., llama3-8b-8192, claude-3-5-sonnet-20241022)</string>
+			<key>label</key>
+			<string>Custom Model ID</string>
+			<key>type</key>
+			<string>textfield</string>
+			<key>variable</key>
+			<string>custom_model_id</string>
+		</dict>
+		<dict>
+			<key>config</key>
+			<dict>
+				<key>default</key>
+				<string></string>
+				<key>placeholder</key>
+				<string>https://api.groq.com/openai/v1</string>
+				<key>required</key>
+				<false/>
+				<key>trim</key>
+				<true/>
+			</dict>
+			<key>description</key>
+			<string>Optional when using Custom model. Base URL for the API provider. Falls back to ChatGPT API Endpoint if empty.</string>
+			<key>label</key>
+			<string>Custom API Hostname</string>
+			<key>type</key>
+			<string>textfield</string>
+			<key>variable</key>
+			<string>custom_api_hostname</string>
 		</dict>
 		<dict>
 			<key>config</key>
@@ -2711,6 +2757,10 @@ Query DALL·E via the `dalle` keyword.
 		<key>chatgpt_api_endpoint</key>
 		<string>https://api.openai.com/v1/chat/completions</string>
 		<key>chatgpt_model_override</key>
+		<string></string>
+		<key>custom_api_hostname</key>
+		<string></string>
+		<key>custom_model_id</key>
 		<string></string>
 		<key>dalle_api_endpoint</key>
 		<string>https://api.openai.com/v1/images/generations</string>
